@@ -1,0 +1,15 @@
+{
+  "name": "telemedicine-queue-api",
+  "version": "1.0.0",
+  "description": "REST API wrapper for @sh66n/telemedicine-queue-optimizer",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@sh66n/telemedicine-queue-optimizer": "^1.0.1",
+    "express": "^4.18.2"
+  }
+}
